@@ -994,9 +994,6 @@ INSERT INTO Book_Author (BookID, YearPublished, Author, ISBN, Publisher, URL, Lo
 VALUES (12, 2022, 'Jasser Auda', '9786030000012', 'Publisher 12', 'https://books.qu.edu.sa/book12', 'Location 12');
 
 INSERT INTO Book_Author (BookID, YearPublished, Author, ISBN, Publisher, URL, Location) 
-VALUES (12, 2022, 'Jasser Auda', '9786030000012', 'Publisher 12', 'https://books.qu.edu.sa/book12', 'Location 12');
-
-INSERT INTO Book_Author (BookID, YearPublished, Author, ISBN, Publisher, URL, Location) 
 VALUES (13, 2023, 'Nouman Ali Khan', '9786030000013', 'Publisher 13', 'https://books.qu.edu.sa/book13', 'Location 13');
 
 INSERT INTO Book_Author (BookID, YearPublished, Author, ISBN, Publisher, URL, Location) 
